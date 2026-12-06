@@ -1,6 +1,7 @@
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 
+// Nested documentation and email templates are not site entry pages.
 const HTML_ENTRY = /^(?:index\.html|(?:public|src)\/index\.html)$/;
 const NEXT_ENTRY = /^((?:.*\/)?)((?:src\/)?)(app\/layout|pages\/_app)\.(?:tsx|jsx|js|ts)$/;
 
