@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 
-const HTML_ENTRY = /(?:^|\/)index\.html$/;
+const HTML_ENTRY = /^(?:index\.html|(?:public|src)\/index\.html)$/;
 const NEXT_ENTRY = /^((?:.*\/)?)((?:src\/)?)(app\/layout|pages\/_app)\.(?:tsx|jsx|js|ts)$/;
 
 const anyExists = (root, paths) => paths.some((p) => existsSync(path.join(root, p)));
